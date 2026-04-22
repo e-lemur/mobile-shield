@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bouclier Mobile</string>
+    <string name="tab_dashboard">Tableau de bord</string>
+    <string name="tab_link">Lien / SMS</string>
+    <string name="tab_apps">Applications</string>
+    <string name="link_hint">Collez un lien ou un SMS suspect…</string>
+    <string name="scan_link">Analyser</string>
+    <string name="scan_apps">Analyser les applications</string>
+    <string name="disclaimer">Cet outil est un bouclier complémentaire : il ne remplace pas votre antivirus.</string>
+</resources>
